@@ -106,7 +106,7 @@
     "react-dom": "^19.1.0",
     "tailwind-merge": "^3.5.0",
     "tailwindcss": "^4.2.2",
-    "ws": "^8.21.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@biomejs/biome": "2.4.12",
